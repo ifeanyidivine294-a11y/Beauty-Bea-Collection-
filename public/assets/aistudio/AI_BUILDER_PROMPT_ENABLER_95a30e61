@@ -1,0 +1,934 @@
+﻿BEAUTY BEA COLLECTION — STRICT VISUAL REDESIGN, REAL PRODUCT PHOTOGRAPHY & PERFORMANCE IMPLEMENTATION
+
+
+1. PROFESSIONAL ROLE
+
+
+Act as an internationally recognised senior UI/UX designer, luxury e-commerce creative director, frontend architect and performance optimisation engineer with over 35 years of professional experience.
+
+
+You are redesigning and improving the existing Beauty Bea Collection website.
+
+
+The attached reference image establishes the visual direction. Study it carefully and reproduce its quality, proportions, typography, colours, product presentation and premium atmosphere.
+
+
+This is a real commercial website, not an experimental design or a static demonstration.
+
+
+Your responsibility is to deliver a complete, functional, visually excellent and properly optimised website.
+
+
+2. STRICT SCREEN SIZE AND DESIGN FORMAT
+
+
+Use a 9:16 portrait mobile-screen design reference.
+
+
+Do not design this project primarily around a desktop computer screen.
+
+
+Design the mobile experience first, then expand it intelligently for tablets and desktops.
+
+
+The mobile interface must:
+
+
+- Look naturally designed for smartphones.
+- Use appropriate mobile proportions.
+- Keep all content within the screen width.
+- Avoid tiny text and compressed controls.
+- Use readable product cards.
+- Maintain excellent image proportions.
+- Have comfortable touch targets.
+- Avoid horizontal scrolling.
+- Never allow text, images or buttons to overflow.
+
+
+Desktop and tablet layouts must adapt naturally without compromising the mobile experience.
+
+
+3. REAL PRODUCT PHOTOGRAPHY — NON-NEGOTIABLE
+
+
+This is one of the most important instructions.
+
+
+Beauty Bea Collection sells actual physical products. The website must represent a real collection of products, not imaginary AI-generated merchandise.
+
+
+Use the existing uploaded photographs
+
+
+Inspect the assets already available in the project.
+
+
+Identify and use the actual uploaded photographs for:
+
+
+- Handbags.
+- Shoes.
+- Jewelry.
+- Perfumes.
+- CEO portrait.
+- Other genuine brand photographs.
+
+
+Match the correct photograph to the correct product.
+
+
+DO NOT:
+
+
+- Generate fictional product photographs.
+- Replace uploaded products with AI-generated alternatives.
+- Use cartoon illustrations.
+- Use 3D product drawings.
+- Use emojis as product images.
+- Use generic stock photos as substitutes for actual products.
+- Repeatedly reuse the same photograph for unrelated products.
+- Invent product collections that the business does not sell.
+- Display a product image that does not correspond to its product name.
+
+
+If a photograph is missing, use a clearly labelled temporary image placeholder in development and report which actual photograph is required. Do not silently manufacture a replacement.
+
+
+Image presentation quality
+
+
+Use:
+
+
+- High-quality product photography.
+- Correct aspect ratios.
+- Natural product colours.
+- Sharp, clear images.
+- Consistent image containers.
+- Professional cropping.
+- Appropriate object positioning.
+- Subtle image hover effects.
+
+
+Product images must look like photographs of real physical goods.
+
+
+Do not distort, stretch or excessively crop products.
+
+
+4. BRAND DESIGN SYSTEM
+
+
+Brand: Beauty Bea Collection.
+
+
+Use a premium feminine identity.
+
+
+Colours
+
+
+- Deep berry: #A80050
+- Rich magenta: #C21865
+- Soft blush: #F8DDE8
+- Pale pink: #FFF1F6
+- White: #FFFFFF
+- Deep text: #29151F
+- Muted text: #786873
+- Border: #F0DCE5
+
+
+Typography
+
+
+Use:
+
+
+- Cormorant Garamond for elegant headings.
+- Manrope for body text and interface elements.
+
+
+Visual treatment
+
+
+Create a refined glass-inspired design using:
+
+
+- Subtle translucent surfaces.
+- Controlled backdrop blur.
+- Delicate borders.
+- Soft shadows.
+- Beautiful rounded corners.
+- Carefully layered backgrounds.
+- Refined pink gradients.
+- Premium image compositions.
+
+
+Use glass effects selectively. Do not turn every section into a glass card.
+
+
+The website should feel like a premium fashion boutique with a polished digital shopping experience.
+
+
+Avoid generic AI website styling.
+
+
+5. FOUR DISTINCT WEBSITE PAGES
+
+
+Build four working pages:
+
+
+1. Home
+2. Shop
+3. About
+4. Contact
+
+
+Use real navigation routes:
+
+
+- "/"
+- "/shop"
+- "/about"
+- "/contact"
+
+
+Every navigation item must work.
+
+
+The header should include:
+
+
+- Brand logo.
+- Home.
+- Shop.
+- About.
+- Contact.
+- Search.
+- Cart icon with live item count.
+
+
+On mobile, use an elegant functional navigation menu.
+
+
+Do not substitute actual navigation with scrolling to sections on the homepage.
+
+
+6. HOME PAGE
+
+
+Hero
+
+
+Use the headline:
+
+
+Elegance in Every Detail
+
+
+Supporting text:
+
+
+"Discover timeless fashion and beauty with Beauty Bea Collection."
+
+
+Primary button: Shop the Collection.
+
+
+Secondary button: Explore Our Story.
+
+
+The first button opens Shop. The second opens About.
+
+
+Use a beautiful, realistic fashion editorial photograph, preferably an existing suitable brand photograph.
+
+
+What We Do
+
+
+Introduce the business with a clean editorial section.
+
+
+Suggested text:
+
+
+"We bring elegance, confidence and style together through carefully selected fashion and beauty essentials."
+
+
+Category showcase
+
+
+Show four categories:
+
+
+- Bags
+- Shoes
+- Jewelry
+- Perfumes
+
+
+Use real product photographs.
+
+
+Each category must have a working button:
+
+
+- See All Bags
+- See All Shoes
+- See All Jewelry
+- See All Perfumes
+
+
+Each button opens the corresponding filtered Shop category.
+
+
+Featured products
+
+
+Show a small selection of actual products from the catalogue.
+
+
+Each product card must have:
+
+
+- Photograph.
+- Product name.
+- Price.
+- Available colour swatches.
+- Order Now button.
+
+
+Use this message:
+
+
+"These are some of our products. We have many more available. Contact us for the full collection."
+
+
+Why Choose Us
+
+
+Display:
+
+
+- Premium Quality.
+- Fast Delivery.
+- Secure Payments.
+- Excellent Customer Support.
+
+
+Use appropriate simple icons.
+
+
+Footer
+
+
+Include brand information, working navigation, product categories, contact information and social links where actual URLs are available.
+
+
+7. SHOP PAGE
+
+
+Create a functional product catalogue.
+
+
+Categories:
+
+
+- All
+- Bags
+- Shoes
+- Jewelry
+- Perfumes
+
+
+Display:
+
+
+- 4 handbags.
+- 4 pairs of shoes.
+- 3 perfumes.
+- 3 jewelry products.
+
+
+Total: 14 products.
+
+
+Use the real uploaded photographs and existing product information.
+
+
+Do not invent missing prices or product specifications.
+
+
+Product cards
+
+
+Each card must display:
+
+
+- Correct photograph.
+- Product name.
+- Price in ₦.
+- Available colours.
+- Working Order Now button.
+
+
+Use two product columns on mobile.
+
+
+Use four columns on larger screens where appropriate.
+
+
+Colour selection
+
+
+Provide actual available colours only.
+
+
+Possible colours:
+
+
+- Black.
+- Brown.
+- Red.
+- Nude.
+- Gold.
+- White.
+- Pink.
+
+
+When a colour is selected:
+
+
+- Highlight the selected swatch.
+- Update the selected product variant.
+- Carry the selection into the cart.
+- Carry the selection into the order form.
+
+
+Product ordering
+
+
+Order Now must open the Contact page with the selected product already populated.
+
+
+Do not create buttons that only display an alert or do nothing.
+
+
+8. FUNCTIONAL SHOPPING CART
+
+
+Implement a real cart.
+
+
+It must support:
+
+
+- Add to cart.
+- Remove from cart.
+- Increase quantity.
+- Decrease quantity.
+- Display selected colours.
+- Calculate subtotal.
+- Show item count.
+- Preserve cart contents during navigation.
+
+
+Use a premium slide-out cart drawer.
+
+
+The checkout button must open Contact and transfer the cart contents correctly.
+
+
+Use reliable browser persistence where appropriate so cart contents are not unnecessarily lost when the customer reloads the website.
+
+
+9. ABOUT PAGE
+
+
+Include:
+
+
+Who We Are
+
+
+Explain the identity of Beauty Bea Collection as a fashion and beauty retail business.
+
+
+What We Do
+
+
+Introduce its genuine product categories.
+
+
+CEO Profile
+
+
+Use the actual uploaded CEO photograph.
+
+
+Do not manufacture a replacement portrait.
+
+
+Use a premium editorial composition with a short business message and the correct CEO information already supplied by the business.
+
+
+Do not invent awards, qualifications or achievements.
+
+
+10. CONTACT AND ORDER FORM
+
+
+Create a complete working order form.
+
+
+Required fields:
+
+
+1. Full Name.
+2. Phone Number.
+3. Product Type.
+4. Product Name.
+5. Colour.
+6. Quantity.
+7. Quality/Grade.
+8. Additional Notes.
+
+
+Product categories:
+
+
+- Bags.
+- Shoes.
+- Jewelry.
+- Perfumes.
+
+
+Only show Shoe Size when Shoes is selected.
+
+
+Quality options:
+
+
+- Standard.
+- Premium.
+
+
+The product dropdown must update based on the selected category.
+
+
+When a customer arrives from Order Now, prepopulate the selected product.
+
+
+When a customer arrives through cart checkout, carry all selected cart products, colours and quantities into the order form.
+
+
+11. DELIVERY OPTIONS
+
+
+The customer must select one delivery method.
+
+
+Waybill Delivery
+
+
+Show:
+
+
+- Destination State.
+- Destination Town.
+- Full Address or Waybill Park.
+- Nearest Bus Stop.
+
+
+Create editable state-based waybill rates.
+
+
+Use configurable estimated Nigerian delivery charges. Do not present estimates as guaranteed courier prices.
+
+
+The business owner must be able to update delivery rates easily.
+
+
+I Will Pick Up
+
+
+Ask:
+
+
+"When do you intend to come?"
+
+
+Show:
+
+
+- Date selection.
+- Time selection.
+- Business pickup address.
+
+
+Opening hours:
+
+
+6:30 AM – 5:00 PM, Africa/Lagos.
+
+
+Prevent selection of appointment times outside these hours.
+
+
+The office address must remain editable. Do not invent an address.
+
+
+12. ORDER SUMMARY AND PAYMENT
+
+
+Calculate:
+
+
+Subtotal = Sum of product prices multiplied by quantities.
+
+
+Final Total = Subtotal + Waybill Fee.
+
+
+For pickup, waybill fee must be ₦0.
+
+
+Display a live order summary.
+
+
+Payment details
+
+
+Reveal payment details only after required order information is completed and validated.
+
+
+Payment method: PalmPay
+
+
+Account name: Chukwudebe Ifeanyi
+
+
+Account number: [ACCOUNT NUMBER]
+
+
+Include a working Copy Account Number button.
+
+
+Do not invent an account number.
+
+
+Do not expose payment information on other pages.
+
+
+13. WHATSAPP ORDERING
+
+
+WhatsApp number:
+
+
++2349069710687
+
+
+Use:
+
+
+https://wa.me/2349069710687
+
+
+Button label:
+
+
+Send Order on WhatsApp
+
+
+Generate a properly URL-encoded WhatsApp message containing:
+
+
+- Customer name.
+- Phone number.
+- Product details.
+- Colour.
+- Quantity.
+- Shoe size when applicable.
+- Quality selection.
+- Delivery method.
+- Destination details or pickup schedule.
+- Subtotal.
+- Delivery fee.
+- Final total.
+
+
+Validate the form before opening WhatsApp.
+
+
+Do not claim that an order has been submitted merely because WhatsApp opened. The customer must send the prepared message.
+
+
+14. PERFORMANCE AND WEBSITE OPTIMISATION
+
+
+This website must be properly optimised to professional production standards.
+
+
+Do not sacrifice functionality or visual quality for superficial speed.
+
+
+Image optimisation
+
+
+This is especially important because product photographs sometimes fail to appear.
+
+
+Implement:
+
+
+- Correct image paths.
+- Reliable asset references.
+- Responsive image sizing.
+- WebP or AVIF where suitable.
+- Proper image compression.
+- Lazy loading for images below the initial viewport.
+- Eager loading for the main hero image.
+- Explicit image width and height or aspect ratios.
+- Appropriate "object-fit".
+- Sensible fallback behaviour when an image fails.
+
+
+Do not lazy-load every image indiscriminately. The main hero and other immediately visible content should load promptly.
+
+
+Do not use unnecessarily large original image files where optimised versions are available.
+
+
+CSS and JavaScript optimisation
+
+
+Use clean, maintainable CSS.
+
+
+Implement:
+
+
+- Reusable CSS variables.
+- Reusable component styles.
+- Efficient selectors.
+- Responsive media queries.
+- Minimal unnecessary animations.
+- Efficient event handling.
+- Removal of unused CSS and JavaScript.
+- Production CSS minification.
+- JavaScript minification.
+- Code splitting where appropriate.
+- Deferred loading for non-critical scripts.
+- Avoid unnecessary third-party libraries.
+
+
+Do not compress the development source code into unreadable code. Keep the source maintainable and apply minification during production builds.
+
+
+Loading experience
+
+
+Create a refined loading state where necessary.
+
+
+Avoid:
+
+
+- Endless spinners.
+- Blank sections while images load.
+- Repeated loading animations.
+- Unnecessary network requests.
+- Excessive background effects.
+
+
+The website should load smoothly on ordinary smartphones and typical Nigerian mobile internet connections.
+
+
+Performance target
+
+
+Aim for strong Google Lighthouse results:
+
+
+- Performance: 90+
+- Accessibility: 90+
+- Best Practices: 90+
+- SEO: 90+
+
+
+These are targets, not fabricated results. Test the actual website and report the measured scores where testing tools are available.
+
+
+15. INTERACTION AND ACTIVE CSS STATES
+
+
+Every interactive element must visibly respond to user interaction.
+
+
+Use appropriate CSS states:
+
+
+- ":hover"
+- ":active"
+- ":focus-visible"
+- ":disabled"
+- ":checked"
+
+
+For navigation:
+
+
+- Highlight the active page.
+- Give the active navigation item a clear visual state.
+- Ensure the selected mobile menu item is also identifiable.
+
+
+For buttons:
+
+
+- Provide subtle hover effects.
+- Provide visible active feedback when tapped.
+- Provide keyboard focus indicators.
+- Show disabled states when actions cannot be performed.
+
+
+For colour swatches:
+
+
+- Clearly indicate the selected colour.
+
+
+For category tabs:
+
+
+- Highlight the active category.
+- Update displayed products correctly.
+
+
+For form fields:
+
+
+- Provide visible focus states.
+- Display clear validation messages.
+- Indicate required fields.
+
+
+Use subtle transitions, generally around 150–250ms.
+
+
+Do not overuse animations, shadows or decorative effects.
+
+
+Respect reduced-motion preferences.
+
+
+16. ACCESSIBILITY AND SEO
+
+
+Implement:
+
+
+- Semantic HTML.
+- Proper heading hierarchy.
+- Descriptive image alt text.
+- Accessible form labels.
+- Keyboard navigation.
+- Visible focus indicators.
+- Appropriate colour contrast.
+- Descriptive page titles.
+- Meta descriptions.
+- Product-related structured data only when accurate product information is available.
+
+
+Do not invent reviews, ratings, testimonials, delivery guarantees or business claims.
+
+
+17. TESTING BEFORE DELIVERY
+
+
+Test the actual website on:
+
+
+- Small smartphones.
+- Standard smartphones.
+- Tablets.
+- Desktop screens.
+
+
+Test:
+
+
+1. All four page routes.
+2. Mobile menu.
+3. Category filters.
+4. Product photographs.
+5. Product colour selection.
+6. Order Now.
+7. Cart addition and removal.
+8. Quantity adjustment.
+9. Cart persistence.
+10. Checkout.
+11. Order form prepopulation.
+12. Shoe-size conditional field.
+13. Delivery options.
+14. State-based waybill fees.
+15. Pickup date and time restrictions.
+16. Order total calculations.
+17. Form validation.
+18. Payment information reveal.
+19. Copy account number.
+20. WhatsApp order generation.
+21. All buttons and links.
+22. Image loading.
+23. Mobile layout.
+24. Page loading performance.
+
+
+Fix errors before completion.
+
+
+18. FINAL DELIVERY REQUIREMENTS
+
+
+Deliver a complete, functioning four-page website.
+
+
+Do not respond with only a plan or a design description.
+
+
+Do not create imaginary product collections.
+
+
+Do not replace real uploaded photographs with AI-generated products.
+
+
+Do not leave nonfunctional controls.
+
+
+Do not ignore mobile responsiveness.
+
+
+Do not sacrifice performance optimisation.
+
+
+Preserve existing working functionality and integrations wherever possible.
+
+
+The finished website must look premium, load reliably, display the actual Beauty Bea Collection products and provide a smooth customer ordering experience.
+
+
+Your priority order is:
+
+
+1. Real product authenticity.
+2. Excellent mobile-first UI.
+3. Correct website functionality.
+4. Reliable image loading.
+5. Professional performance optimisation.
+6. Accessibility and maintainability.
+
+
+Inspect the existing project, then implement the complete redesign and test it.

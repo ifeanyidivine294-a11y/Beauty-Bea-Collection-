@@ -1,188 +1,204 @@
 import React from 'react';
-import { Phone, Mail, Clock, MapPin, Instagram, Facebook, Youtube } from 'lucide-react';
+import { Phone, Mail, Clock, MapPin } from 'lucide-react';
 import { Logo } from './Logo';
 import { BUSINESS_CONFIG } from '../config/business';
 import { useNavigation } from '../context/NavigationContext';
+import { useStoreStatus } from '../utils/time';
 
 export const Footer: React.FC = () => {
   const { navigate } = useNavigation();
+  const storeStatus = useStoreStatus();
 
   return (
-    <footer className="relative bg-gradient-to-b from-[#29151F] via-[#200E17] to-[#14080F] text-white pt-16 pb-20 md:pb-12 border-t border-[#3A222F]">
+    <footer className="relative bg-gradient-to-b from-[#29151F] via-[#200E17] to-[#14080F] text-white pt-14 pb-24 md:pb-12 border-t border-[#3A222F]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
-          {/* Column 1: Brand & Tagline */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+          {/* Column 1: Brand & Contact Channels */}
           <div className="space-y-4">
-            <div
+            <button
+              type="button"
               onClick={() => navigate('/')}
-              className="cursor-pointer inline-block"
-              role="button"
-              tabIndex={0}
+              className="cursor-pointer inline-block text-left"
+              aria-label="Back to Home"
             >
               <Logo variant="dark" size="md" />
-            </div>
+            </button>
             <p className="font-serif italic text-base text-[#F8DDE8]">
-              "{BUSINESS_CONFIG.tagline}"
+              Style. Confidence. You.
             </p>
-            <p className="text-xs text-[#A89CA4] leading-relaxed max-w-xs">
-              Curated Nigerian fashion and beauty boutique offering premium handbags, stylish footwear, timeless jewelry and captivating fragrances.
+            <p className="text-xs text-[#C7BCC3] leading-relaxed max-w-xs">
+              Curated Nigerian fashion and beauty boutique offering handbags, footwear, jewelry, and fragrances.
             </p>
 
-            {/* Social Media Links */}
-            <div className="flex items-center gap-3 pt-2">
+            {/* Real clickable communication channels */}
+            <div className="flex items-center gap-2.5 pt-1">
               <a
                 href={BUSINESS_CONFIG.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full bg-white/10 hover:bg-[#A80050] flex items-center justify-center transition-colors text-white"
-                aria-label="WhatsApp"
+                className="px-3.5 py-2 rounded-full bg-white/10 hover:bg-[#A80050] bb-transition text-white text-xs font-semibold inline-flex items-center gap-1.5"
+                aria-label="Message us on WhatsApp"
               >
-                <Phone className="w-4 h-4" />
+                <Phone className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>WhatsApp</span>
               </a>
               <a
                 href={`mailto:${BUSINESS_CONFIG.email}`}
-                className="w-8 h-8 rounded-full bg-white/10 hover:bg-[#A80050] flex items-center justify-center transition-colors text-white"
-                aria-label="Email"
+                className="px-3.5 py-2 rounded-full bg-white/10 hover:bg-[#A80050] bb-transition text-white text-xs font-semibold inline-flex items-center gap-1.5"
+                aria-label="Send us an email"
               >
-                <Mail className="w-4 h-4" />
+                <Mail className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Email</span>
               </a>
-              <span className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/70">
-                <Instagram className="w-4 h-4" />
-              </span>
-              <span className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/70">
-                <Facebook className="w-4 h-4" />
-              </span>
-              <span className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/70">
-                <Youtube className="w-4 h-4" />
-              </span>
             </div>
           </div>
 
-          {/* Column 2: Navigation Links */}
+          {/* Column 2: Quick Links */}
           <div className="space-y-4">
             <h4 className="font-serif text-lg font-semibold tracking-wider text-white">
-              Navigation
+              Quick Links
             </h4>
-            <ul className="space-y-2.5 text-xs text-[#A89CA4]">
+            <ul className="space-y-2.5 text-xs text-[#C7BCC3]">
               <li>
                 <button
+                  type="button"
                   onClick={() => navigate('/')}
-                  className="hover:text-[#F8DDE8] transition-colors cursor-pointer"
+                  className="hover:text-[#F8DDE8] bb-transition cursor-pointer py-0.5"
                 >
-                  Home Page
+                  Home
                 </button>
               </li>
               <li>
                 <button
-                  onClick={() => navigate('/shop')}
-                  className="hover:text-[#F8DDE8] transition-colors cursor-pointer"
+                  type="button"
+                  onClick={() => navigate('/shop', { category: 'All' })}
+                  className="hover:text-[#F8DDE8] bb-transition cursor-pointer py-0.5"
                 >
-                  Shop Catalogue
+                  Shop
                 </button>
               </li>
               <li>
                 <button
+                  type="button"
                   onClick={() => navigate('/about')}
-                  className="hover:text-[#F8DDE8] transition-colors cursor-pointer"
+                  className="hover:text-[#F8DDE8] bb-transition cursor-pointer py-0.5"
                 >
-                  About Our Boutique
+                  About
                 </button>
               </li>
               <li>
                 <button
+                  type="button"
                   onClick={() => navigate('/contact')}
-                  className="hover:text-[#F8DDE8] transition-colors cursor-pointer"
+                  className="hover:text-[#F8DDE8] bb-transition cursor-pointer py-0.5"
                 >
-                  Contact & Order
+                  Contact
                 </button>
               </li>
             </ul>
           </div>
 
-          {/* Column 3: Collections */}
+          {/* Column 3: Shop Categories */}
           <div className="space-y-4">
             <h4 className="font-serif text-lg font-semibold tracking-wider text-white">
               Shop Categories
             </h4>
-            <ul className="space-y-2.5 text-xs text-[#A89CA4]">
+            <ul className="space-y-2.5 text-xs text-[#C7BCC3]">
               <li>
                 <button
+                  type="button"
                   onClick={() => navigate('/shop', { category: 'Bags' })}
-                  className="hover:text-[#F8DDE8] transition-colors cursor-pointer text-left"
+                  className="hover:text-[#F8DDE8] bb-transition cursor-pointer text-left py-0.5"
                 >
-                  Handbags & Totes (4 Designs)
+                  Bags
                 </button>
               </li>
               <li>
                 <button
+                  type="button"
                   onClick={() => navigate('/shop', { category: 'Shoes' })}
-                  className="hover:text-[#F8DDE8] transition-colors cursor-pointer text-left"
+                  className="hover:text-[#F8DDE8] bb-transition cursor-pointer text-left py-0.5"
                 >
-                  Footwear & Heels (4 Designs)
+                  Shoes
                 </button>
               </li>
               <li>
                 <button
-                  onClick={() => navigate('/shop', { category: 'Perfumes' })}
-                  className="hover:text-[#F8DDE8] transition-colors cursor-pointer text-left"
-                >
-                  Signature Fragrances (3 Scents)
-                </button>
-              </li>
-              <li>
-                <button
+                  type="button"
                   onClick={() => navigate('/shop', { category: 'Jewelry' })}
-                  className="hover:text-[#F8DDE8] transition-colors cursor-pointer text-left"
+                  className="hover:text-[#F8DDE8] bb-transition cursor-pointer text-left py-0.5"
                 >
-                  Timeless Jewelry (3 Sets)
+                  Jewelry
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => navigate('/shop', { category: 'Perfumes' })}
+                  className="hover:text-[#F8DDE8] bb-transition cursor-pointer text-left py-0.5"
+                >
+                  Perfumes
                 </button>
               </li>
             </ul>
           </div>
 
-          {/* Column 4: Contact & Hours */}
+          {/* Column 4: Contact Us */}
           <div className="space-y-4">
             <h4 className="font-serif text-lg font-semibold tracking-wider text-white">
-              Contact & Hours
+              Contact Us
             </h4>
-            <ul className="space-y-3 text-xs text-[#A89CA4]">
+            <ul className="space-y-3 text-xs text-[#C7BCC3]">
               <li className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-[#C21865] shrink-0 mt-0.5" />
+                <Phone className="w-4 h-4 text-[#F8DDE8] shrink-0 mt-0.5" aria-hidden="true" />
                 <a
                   href={BUSINESS_CONFIG.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#F8DDE8] transition-colors text-white font-medium"
+                  className="hover:text-[#F8DDE8] bb-transition text-white font-medium"
                 >
                   {BUSINESS_CONFIG.whatsappNumber}
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
-                <Mail className="w-4 h-4 text-[#C21865] shrink-0 mt-0.5" />
+                <Mail className="w-4 h-4 text-[#F8DDE8] shrink-0 mt-0.5" aria-hidden="true" />
                 <a
                   href={`mailto:${BUSINESS_CONFIG.email}`}
-                  className="hover:text-[#F8DDE8] transition-colors break-all"
+                  className="hover:text-[#F8DDE8] bb-transition break-all"
                 >
                   {BUSINESS_CONFIG.email}
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
-                <Clock className="w-4 h-4 text-[#C21865] shrink-0 mt-0.5" />
-                <span>6:30 AM – 5:00 PM (Africa/Lagos)</span>
+                <Clock className="w-4 h-4 text-[#F8DDE8] shrink-0 mt-0.5" aria-hidden="true" />
+                <div>
+                  <span className="block">{BUSINESS_CONFIG.hours.display} (Africa/Lagos)</span>
+                  <span className="inline-flex items-center gap-1.5 mt-1 font-semibold">
+                    <span
+                      className={`w-2 h-2 rounded-full ${
+                        storeStatus.isOpen ? 'bg-emerald-400' : 'bg-amber-300'
+                      }`}
+                      aria-hidden="true"
+                    />
+                    <span className={storeStatus.isOpen ? 'text-emerald-300' : 'text-amber-200'}>
+                      {storeStatus.isOpen ? 'Open Now' : 'Closed'}
+                    </span>
+                  </span>
+                </div>
               </li>
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#C21865] shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#F8DDE8] shrink-0 mt-0.5" aria-hidden="true" />
                 <span>{BUSINESS_CONFIG.town}, Nigeria</span>
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Footer Bottom Line */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#A89CA4]">
+        {/* Bottom Copyright Line */}
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#C7BCC3]">
           <p>© 2026 Beauty Bea Collection. All rights reserved.</p>
-          <p className="font-serif italic text-white/90">
-            Shop Smart. Look Elegant.
+          <p className="font-serif italic text-sm text-[#F8DDE8]">
+            Look Elegant. Feel Beautiful.
           </p>
         </div>
       </div>

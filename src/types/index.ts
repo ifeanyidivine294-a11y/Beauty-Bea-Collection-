@@ -22,6 +22,12 @@ export interface Product {
   sizes?: number[]; // Only for shoes: 36, 37, 38, 39, 40, 41
 }
 
+export interface PreselectedProduct {
+  product: Product;
+  color: ProductColor;
+  size?: number;
+}
+
 export interface CartItem {
   id: string; // unique composite key: `${productId}-${color}-${size ?? 'default'}`
   product: Product;
@@ -33,12 +39,6 @@ export interface CartItem {
 export type DeliveryMethod = 'waybill' | 'pickup';
 
 export type QualityGrade = 'Standard' | 'Premium';
-
-export interface NigerianStateRate {
-  state: string;
-  fee: number;
-  zone: string;
-}
 
 export interface BusinessConfig {
   name: string;
@@ -65,25 +65,4 @@ export interface BusinessConfig {
     accountNumber: string;
     isPlaceholder: boolean;
   };
-}
-
-export interface OrderFormData {
-  fullName: string;
-  phoneNumber: string;
-  productType: ProductType;
-  productName: string;
-  color: ProductColor;
-  shoeSize?: number;
-  quantity: number;
-  qualityGrade: QualityGrade;
-  additionalNotes: string;
-  deliveryMethod: DeliveryMethod;
-  // Waybill fields
-  destinationState: string;
-  destinationTown: string;
-  deliveryAddressOrPark: string;
-  nearestBusStop: string;
-  // Pickup fields
-  pickupDate: string;
-  pickupTime: string;
 }

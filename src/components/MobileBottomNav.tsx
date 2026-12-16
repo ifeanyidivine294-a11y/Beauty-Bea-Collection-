@@ -5,49 +5,41 @@ import { useNavigation } from '../context/NavigationContext';
 export const MobileBottomNav: React.FC = () => {
   const { currentPath, navigate } = useNavigation();
 
+  const items = [
+    { path: '/', label: 'Home', icon: Home },
+    { path: '/shop', label: 'Shop', icon: ShoppingBag },
+    { path: '/about', label: 'About', icon: User },
+    { path: '/contact', label: 'Contact', icon: Phone },
+  ] as const;
+
   return (
-    <div className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#F0DCE5] px-4 py-2 shadow-lg">
+    <nav
+      aria-label="Mobile Bottom Navigation"
+      className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#F0DCE5] px-2 py-1.5 shadow-[0_-4px_16px_rgba(41,21,31,0.06)]"
+    >
       <div className="grid grid-cols-4 gap-1">
-        <button
-          onClick={() => navigate('/')}
-          className={`flex flex-col items-center justify-center py-1 rounded-xl transition-colors ${
-            currentPath === '/' ? 'text-[#A80050]' : 'text-[#786873]'
-          }`}
-        >
-          <Home className="w-5 h-5" />
-          <span className="text-[10px] font-semibold mt-0.5">Home</span>
-        </button>
-
-        <button
-          onClick={() => navigate('/shop')}
-          className={`flex flex-col items-center justify-center py-1 rounded-xl transition-colors ${
-            currentPath === '/shop' ? 'text-[#A80050]' : 'text-[#786873]'
-          }`}
-        >
-          <ShoppingBag className="w-5 h-5" />
-          <span className="text-[10px] font-semibold mt-0.5">Shop</span>
-        </button>
-
-        <button
-          onClick={() => navigate('/about')}
-          className={`flex flex-col items-center justify-center py-1 rounded-xl transition-colors ${
-            currentPath === '/about' ? 'text-[#A80050]' : 'text-[#786873]'
-          }`}
-        >
-          <User className="w-5 h-5" />
-          <span className="text-[10px] font-semibold mt-0.5">About</span>
-        </button>
-
-        <button
-          onClick={() => navigate('/contact')}
-          className={`flex flex-col items-center justify-center py-1 rounded-xl transition-colors ${
-            currentPath === '/contact' ? 'text-[#A80050]' : 'text-[#786873]'
-          }`}
-        >
-          <Phone className="w-5 h-5" />
-          <span className="text-[10px] font-semibold mt-0.5">Contact</span>
-        </button>
+        {items.map(({ path, label, icon: Icon }) => {
+          const isActive = currentPath === path;
+          return (
+            <button
+              key={path}
+              type="button"
+              onClick={() => navigate(path)}
+              aria-current={isActive ? 'page' : undefined}
+              className={`flex flex-col items-center justify-center py-1.5 min-h-[44px] rounded-xl bb-transition cursor-pointer ${
+                isActive
+                  ? 'text-[#A80050] bg-[#FFF1F6]'
+                  : 'text-[#786873] hover:text-[#29151F] active:bg-[#FFF1F6]/50'
+              }`}
+            >
+              <Icon className="w-5 h-5" aria-hidden="true" />
+              <span className={`text-[11px] mt-0.5 ${isActive ? 'font-bold' : 'font-medium'}`}>
+                {label}
+              </span>
+            </button>
+          );
+        })}
       </div>
-    </div>
+    </nav>
   );
 };

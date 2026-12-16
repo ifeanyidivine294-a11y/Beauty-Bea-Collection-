@@ -26,8 +26,8 @@ export const Logo: React.FC<LogoProps> = ({ className = '', variant = 'light', s
         >
           <defs>
             <linearGradient id={`crownGrad-${variant}`} x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color={isDark ? '#F8DDE8' : '#C21865'} />
-              <stop offset="100%" stop-color={isDark ? '#FFFFFF' : '#A80050'} />
+              <stop offset="0%" stopColor={isDark ? '#F8DDE8' : '#C21865'} />
+              <stop offset="100%" stopColor={isDark ? '#FFFFFF' : '#A80050'} />
             </linearGradient>
           </defs>
 
@@ -44,12 +44,12 @@ export const Logo: React.FC<LogoProps> = ({ className = '', variant = 'light', s
           <text
             x="50"
             y="85"
-            font-family="'Cormorant Garamond', Georgia, serif"
-            font-size="46"
-            font-weight="700"
-            font-style="italic"
+            fontFamily="'Cormorant Garamond', Georgia, serif"
+            fontSize="46"
+            fontWeight="700"
+            fontStyle="italic"
             fill={`url(#crownGrad-${variant})`}
-            text-anchor="middle"
+            textAnchor="middle"
           >
             B
           </text>
